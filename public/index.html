@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a17">
+  <title>Durak Club | Kart Masası</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/socket.io/socket.io.js" defer></script>
+  <script src="/client.js" defer></script>
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Durak Club ana sayfa">
+      <span class="brand-mark"><span>♠</span><span>♦</span></span>
+      <span class="brand-name">DURAK <b>CLUB</b><small>PRIVATE CARD ROOM</small></span>
+    </a>
+    <div class="topbar-right">
+      <span class="connection" id="connection-status" aria-label="Bağlanıyor" title="Bağlanıyor"><i id="connection-light"></i></span>
+      <span class="pagon-badge" aria-label="Pagon hedefi" title="Pagon hedefi"><strong id="pagon-rank">6</strong></span>
+    </div>
+  </header>
+  <main id="view" class="view" aria-live="polite"></main>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
